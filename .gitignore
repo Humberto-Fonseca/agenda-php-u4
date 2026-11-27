@@ -1,0 +1,7 @@
+config/credenciales.php
+archivos/*
+!archivos/.htaccess
+!archivos/index.html
+capturas/
+reporte/
+.DS_Store
