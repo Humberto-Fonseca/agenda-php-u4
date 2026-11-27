@@ -1,0 +1,43 @@
+/* Estilos propios de la agenda (complementan a Bootstrap 5) */
+:root {
+    --agenda-fondo: #f4f6fb;
+    --agenda-borde: #dee2e6;
+}
+
+html, body { height: 100%; }
+
+body {
+    background: var(--agenda-fondo);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.navbar .nav-link.active { font-weight: 600; }
+
+/* Fotos redondas de los contactos */
+.avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 1px var(--agenda-borde);
+}
+.avatar-lg { width: 130px; height: 130px; }
+
+.contacto { transition: transform .15s ease, box-shadow .15s ease; }
+.contacto:hover { transform: translateY(-2px); box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .08) !important; }
+
+.min-w-0 { min-width: 0; }
+
+.detalle dt { font-weight: 600; color: #495057; }
+.detalle dd { margin-bottom: .9rem; }
+
+.pie {
+    color: #6c757d;
+    font-size: .875rem;
+    border-top: 1px solid var(--agenda-borde);
+    background: #fff;
+}
